@@ -1,0 +1,16 @@
+text_id,prompt_type,summary,word_count
+1,basic,"[PROMPT]
+
+
+[TEXT]
+sono ella e mi piace studiare la laurea magistrale...",11
+1,role_based,"[PROMPT]
+
+
+[TEXT]
+sono ella e mi piace studiare la laurea magistrale...",11
+1,structured,"[PROMPT]
+
+
+[TEXT]
+sono ella e mi piace studiare la laurea magistrale...",11
