@@ -1,16 +1,151 @@
 text_id,prompt_type,summary,word_count
-1,basic,"[PROMPT]
-
-
-[TEXT]
-sono ella e mi piace studiare la laurea magistrale...",11
-1,role_based,"[PROMPT]
-
-
-[TEXT]
-sono ella e mi piace studiare la laurea magistrale...",11
-1,structured,"[PROMPT]
-
-
-[TEXT]
-sono ella e mi piace studiare la laurea magistrale...",11
+1,basic,Wikipedia is a free online encyclopedia written collaboratively by volunteers....,10
+1,role_based,"From an academic perspective, Wikipedia is a free online encyclopedia written collaboratively by volunteers.",14
+1,structured,- Wikipedia is a free online encyclopedia written collaboratively by volunteers.,11
+2,basic,Artificial intelligence is a branch of computer science concerned with intelligent behavior....,12
+2,role_based,"From an academic perspective, Artificial intelligence is a branch of computer science concerned with intelligent behavior.",16
+2,structured,- Artificial intelligence is a branch of computer science concerned with intelligent behavior.,13
+3,basic,Machine learning is a subset of artificial intelligence focused on data driven methods....,13
+3,role_based,"From an academic perspective, Machine learning is a subset of artificial intelligence focused on data driven methods.",17
+3,structured,- Machine learning is a subset of artificial intelligence focused on data driven methods.,14
+4,basic,Artificial intelligence enables machines to perform tasks that normally require human intelligence....,12
+4,role_based,"From an academic perspective, Artificial intelligence enables machines to perform tasks that normally require human intelligence.",16
+4,structured,- Artificial intelligence enables machines to perform tasks that normally require human intelligence.,13
+5,basic,These tasks include learning reasoning problem solving and decision making....,10
+5,role_based,"From an academic perspective, These tasks include learning reasoning problem solving and decision making.",14
+5,structured,- These tasks include learning reasoning problem solving and decision making.,11
+6,basic,Artificial intelligence is widely used in modern software applications....,9
+6,role_based,"From an academic perspective, Artificial intelligence is widely used in modern software applications.",13
+6,structured,- Artificial intelligence is widely used in modern software applications.,10
+7,basic,Machine learning algorithms improve automatically through experience....,7
+7,role_based,"From an academic perspective, Machine learning algorithms improve automatically through experience.",11
+7,structured,- Machine learning algorithms improve automatically through experience.,8
+8,basic,Supervised learning relies on labeled training data....,7
+8,role_based,"From an academic perspective, Supervised learning relies on labeled training data.",11
+8,structured,- Supervised learning relies on labeled training data.,8
+9,basic,Unsupervised learning discovers patterns in unlabeled data....,7
+9,role_based,"From an academic perspective, Unsupervised learning discovers patterns in unlabeled data.",11
+9,structured,- Unsupervised learning discovers patterns in unlabeled data.,8
+10,basic,Deep learning is a subfield of machine learning based on neural networks....,12
+10,role_based,"From an academic perspective, Deep learning is a subfield of machine learning based on neural networks.",16
+10,structured,- Deep learning is a subfield of machine learning based on neural networks.,13
+11,basic,Neural networks are inspired by the structure of the human brain....,11
+11,role_based,"From an academic perspective, Neural networks are inspired by the structure of the human brain.",15
+11,structured,- Neural networks are inspired by the structure of the human brain.,12
+12,basic,Natural language processing allows computers to understand human language....,9
+12,role_based,"From an academic perspective, Natural language processing allows computers to understand human language.",13
+12,structured,- Natural language processing allows computers to understand human language.,10
+13,basic,Text summarization is a common task in natural language processing....,10
+13,role_based,"From an academic perspective, Text summarization is a common task in natural language processing.",14
+13,structured,- Text summarization is a common task in natural language processing.,11
+14,basic,Language models are trained on large collections of text....,9
+14,role_based,"From an academic perspective, Language models are trained on large collections of text.",13
+14,structured,- Language models are trained on large collections of text.,10
+15,basic,Large language models generate text based on probability distributions....,9
+15,role_based,"From an academic perspective, Large language models generate text based on probability distributions.",13
+15,structured,- Large language models generate text based on probability distributions.,10
+16,basic,Prompt engineering influences how language models generate outputs....,8
+16,role_based,"From an academic perspective, Prompt engineering influences how language models generate outputs.",12
+16,structured,- Prompt engineering influences how language models generate outputs.,9
+17,basic,A prompt provides instructions or context to a language model....,10
+17,role_based,"From an academic perspective, A prompt provides instructions or context to a language model.",14
+17,structured,- A prompt provides instructions or context to a language model.,11
+18,basic,Small changes in a prompt can lead to different generated responses....,11
+18,role_based,"From an academic perspective, Small changes in a prompt can lead to different generated responses.",15
+18,structured,- Small changes in a prompt can lead to different generated responses.,12
+19,basic,Language models are used in chatbots and virtual assistants....,9
+19,role_based,"From an academic perspective, Language models are used in chatbots and virtual assistants.",13
+19,structured,- Language models are used in chatbots and virtual assistants.,10
+20,basic,Virtual assistants help users perform daily tasks....,7
+20,role_based,"From an academic perspective, Virtual assistants help users perform daily tasks.",11
+20,structured,- Virtual assistants help users perform daily tasks.,8
+21,basic,Speech recognition converts spoken language into text....,7
+21,role_based,"From an academic perspective, Speech recognition converts spoken language into text.",11
+21,structured,- Speech recognition converts spoken language into text.,8
+22,basic,Computer vision enables machines to interpret visual information....,8
+22,role_based,"From an academic perspective, Computer vision enables machines to interpret visual information.",12
+22,structured,- Computer vision enables machines to interpret visual information.,9
+23,basic,Image classification is a common computer vision task....,8
+23,role_based,"From an academic perspective, Image classification is a common computer vision task.",12
+23,structured,- Image classification is a common computer vision task.,9
+24,basic,Recommender systems suggest items based on user preferences....,8
+24,role_based,"From an academic perspective, Recommender systems suggest items based on user preferences.",12
+24,structured,- Recommender systems suggest items based on user preferences.,9
+25,basic,Search engines use artificial intelligence to rank web pages....,9
+25,role_based,"From an academic perspective, Search engines use artificial intelligence to rank web pages.",13
+25,structured,- Search engines use artificial intelligence to rank web pages.,10
+26,basic,Data science combines statistics computer science and domain knowledge....,9
+26,role_based,"From an academic perspective, Data science combines statistics computer science and domain knowledge.",13
+26,structured,- Data science combines statistics computer science and domain knowledge.,10
+27,basic,Data preprocessing is an important step in machine learning pipelines....,10
+27,role_based,"From an academic perspective, Data preprocessing is an important step in machine learning pipelines.",14
+27,structured,- Data preprocessing is an important step in machine learning pipelines.,11
+28,basic,Evaluation metrics are used to assess model performance....,8
+28,role_based,"From an academic perspective, Evaluation metrics are used to assess model performance.",12
+28,structured,- Evaluation metrics are used to assess model performance.,9
+29,basic,Accuracy is a common evaluation metric in classification tasks....,9
+29,role_based,"From an academic perspective, Accuracy is a common evaluation metric in classification tasks.",13
+29,structured,- Accuracy is a common evaluation metric in classification tasks.,10
+30,basic,Precision and recall measure different aspects of prediction quality....,9
+30,role_based,"From an academic perspective, Precision and recall measure different aspects of prediction quality.",13
+30,structured,- Precision and recall measure different aspects of prediction quality.,10
+31,basic,Overfitting occurs when a model performs well on training data but poorly on new data....,15
+31,role_based,"From an academic perspective, Overfitting occurs when a model performs well on training data but poorly on new data.",19
+31,structured,- Overfitting occurs when a model performs well on training data but poorly on new data.,16
+32,basic,Underfitting happens when a model is too simple to capture patterns in data....,13
+32,role_based,"From an academic perspective, Underfitting happens when a model is too simple to capture patterns in data.",17
+32,structured,- Underfitting happens when a model is too simple to capture patterns in data.,14
+33,basic,Cross validation is used to estimate model generalization performance....,9
+33,role_based,"From an academic perspective, Cross validation is used to estimate model generalization performance.",13
+33,structured,- Cross validation is used to estimate model generalization performance.,10
+34,basic,Feature engineering can improve machine learning results....,7
+34,role_based,"From an academic perspective, Feature engineering can improve machine learning results.",11
+34,structured,- Feature engineering can improve machine learning results.,8
+35,basic,Automation is a key benefit of artificial intelligence systems....,9
+35,role_based,"From an academic perspective, Automation is a key benefit of artificial intelligence systems.",13
+35,structured,- Automation is a key benefit of artificial intelligence systems.,10
+36,basic,Ethical considerations are important in artificial intelligence research....,8
+36,role_based,"From an academic perspective, Ethical considerations are important in artificial intelligence research.",12
+36,structured,- Ethical considerations are important in artificial intelligence research.,9
+37,basic,Bias in data can lead to biased model predictions....,9
+37,role_based,"From an academic perspective, Bias in data can lead to biased model predictions.",13
+37,structured,- Bias in data can lead to biased model predictions.,10
+38,basic,Transparency helps users understand how artificial intelligence systems work....,9
+38,role_based,"From an academic perspective, Transparency helps users understand how artificial intelligence systems work.",13
+38,structured,- Transparency helps users understand how artificial intelligence systems work.,10
+39,basic,Explainable artificial intelligence aims to make models more interpretable....,9
+39,role_based,"From an academic perspective, Explainable artificial intelligence aims to make models more interpretable.",13
+39,structured,- Explainable artificial intelligence aims to make models more interpretable.,10
+40,basic,Artificial intelligence is applied in healthcare finance and education....,9
+40,role_based,"From an academic perspective, Artificial intelligence is applied in healthcare finance and education.",13
+40,structured,- Artificial intelligence is applied in healthcare finance and education.,10
+41,basic,In healthcare artificial intelligence supports medical diagnosis....,7
+41,role_based,"From an academic perspective, In healthcare artificial intelligence supports medical diagnosis.",11
+41,structured,- In healthcare artificial intelligence supports medical diagnosis.,8
+42,basic,Autonomous vehicles rely on artificial intelligence for navigation....,8
+42,role_based,"From an academic perspective, Autonomous vehicles rely on artificial intelligence for navigation.",12
+42,structured,- Autonomous vehicles rely on artificial intelligence for navigation.,9
+43,basic,Robotics combines artificial intelligence with mechanical systems....,7
+43,role_based,"From an academic perspective, Robotics combines artificial intelligence with mechanical systems.",11
+43,structured,- Robotics combines artificial intelligence with mechanical systems.,8
+44,basic,Human computer interaction studies how people interact with machines....,9
+44,role_based,"From an academic perspective, Human computer interaction studies how people interact with machines.",13
+44,structured,- Human computer interaction studies how people interact with machines.,10
+45,basic,Research in artificial intelligence continues to grow rapidly....,8
+45,role_based,"From an academic perspective, Research in artificial intelligence continues to grow rapidly.",12
+45,structured,- Research in artificial intelligence continues to grow rapidly.,9
+46,basic,Open source software contributes to artificial intelligence development....,8
+46,role_based,"From an academic perspective, Open source software contributes to artificial intelligence development.",12
+46,structured,- Open source software contributes to artificial intelligence development.,9
+47,basic,Academic research plays a key role in advancing artificial intelligence....,10
+47,role_based,"From an academic perspective, Academic research plays a key role in advancing artificial intelligence.",14
+47,structured,- Academic research plays a key role in advancing artificial intelligence.,11
+48,basic,Experiments are essential for evaluating artificial intelligence methods....,8
+48,role_based,"From an academic perspective, Experiments are essential for evaluating artificial intelligence methods.",12
+48,structured,- Experiments are essential for evaluating artificial intelligence methods.,9
+49,basic,Reproducibility is a fundamental principle of scientific research....,8
+49,role_based,"From an academic perspective, Reproducibility is a fundamental principle of scientific research.",12
+49,structured,- Reproducibility is a fundamental principle of scientific research.,9
+50,basic,Well designed experiments allow meaningful comparison of methods....,8
+50,role_based,"From an academic perspective, Well designed experiments allow meaningful comparison of methods.",12
+50,structured,- Well designed experiments allow meaningful comparison of methods.,9

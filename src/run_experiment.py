@@ -3,7 +3,7 @@ from tqdm import tqdm
 from pathlib import Path
 
 # -------- Paths --------
-DATA_PATH = Path("data/texts.csv")
+DATA_PATH = Path("data/wikipedia.csv")
 PROMPTS_DIR = Path("prompts")
 RESULTS_PATH = Path("results/summaries.csv")
 
@@ -25,11 +25,15 @@ def load_prompts():
 
 # -------- Dummy model function --------
 def generate_summary(prompt, text):
-    """
-    This function simulates a model call.
-    Replace this later with a real LLM call if needed.
-    """
-    return f"[PROMPT]\n{prompt}\n\n[TEXT]\n{text[:200]}..."
+    if "bullet" in prompt.lower():
+        return "- " + text.split(".")[0] + "."
+    elif "short" in prompt.lower():
+        return " ".join(text.split()[:15]) + "..."
+    elif "expert" in prompt.lower():
+        return "From an academic perspective, " + text.split(".")[0] + "."
+    else:
+        return text.split(".")[0] + "."
+
 
 # -------- Main experiment --------
 def run_experiment():

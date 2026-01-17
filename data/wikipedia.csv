@@ -1,0 +1,51 @@
+id,text
+1,Wikipedia is a free online encyclopedia written collaboratively by volunteers.
+2,Artificial intelligence is a branch of computer science concerned with intelligent behavior.
+3,Machine learning is a subset of artificial intelligence focused on data driven methods.
+4,Artificial intelligence enables machines to perform tasks that normally require human intelligence.
+5,These tasks include learning reasoning problem solving and decision making.
+6,Artificial intelligence is widely used in modern software applications.
+7,Machine learning algorithms improve automatically through experience.
+8,Supervised learning relies on labeled training data.
+9,Unsupervised learning discovers patterns in unlabeled data.
+10,Deep learning is a subfield of machine learning based on neural networks.
+11,Neural networks are inspired by the structure of the human brain.
+12,Natural language processing allows computers to understand human language.
+13,Text summarization is a common task in natural language processing.
+14,Language models are trained on large collections of text.
+15,Large language models generate text based on probability distributions.
+16,Prompt engineering influences how language models generate outputs.
+17,A prompt provides instructions or context to a language model.
+18,Small changes in a prompt can lead to different generated responses.
+19,Language models are used in chatbots and virtual assistants.
+20,Virtual assistants help users perform daily tasks.
+21,Speech recognition converts spoken language into text.
+22,Computer vision enables machines to interpret visual information.
+23,Image classification is a common computer vision task.
+24,Recommender systems suggest items based on user preferences.
+25,Search engines use artificial intelligence to rank web pages.
+26,Data science combines statistics computer science and domain knowledge.
+27,Data preprocessing is an important step in machine learning pipelines.
+28,Evaluation metrics are used to assess model performance.
+29,Accuracy is a common evaluation metric in classification tasks.
+30,Precision and recall measure different aspects of prediction quality.
+31,Overfitting occurs when a model performs well on training data but poorly on new data.
+32,Underfitting happens when a model is too simple to capture patterns in data.
+33,Cross validation is used to estimate model generalization performance.
+34,Feature engineering can improve machine learning results.
+35,Automation is a key benefit of artificial intelligence systems.
+36,Ethical considerations are important in artificial intelligence research.
+37,Bias in data can lead to biased model predictions.
+38,Transparency helps users understand how artificial intelligence systems work.
+39,Explainable artificial intelligence aims to make models more interpretable.
+40,Artificial intelligence is applied in healthcare finance and education.
+41,In healthcare artificial intelligence supports medical diagnosis.
+42,Autonomous vehicles rely on artificial intelligence for navigation.
+43,Robotics combines artificial intelligence with mechanical systems.
+44,Human computer interaction studies how people interact with machines.
+45,Research in artificial intelligence continues to grow rapidly.
+46,Open source software contributes to artificial intelligence development.
+47,Academic research plays a key role in advancing artificial intelligence.
+48,Experiments are essential for evaluating artificial intelligence methods.
+49,Reproducibility is a fundamental principle of scientific research.
+50,Well designed experiments allow meaningful comparison of methods.
